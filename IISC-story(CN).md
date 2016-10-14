@@ -34,7 +34,7 @@
 
   - 软件部分
     
-    为上述女儿板提供完全定制的Raspberry Pi Realtime Linux kernel、rootfs；提供Ardupilot控制软件的硬件抽象层支持（上述女儿板所带传感器外加模拟超声波输入）；提供Ardupilot地面站（APM Planner 2）软件支持；提供演示应用程序、传感器操作示例代码、文档手册。
+    为上述扩展板提供完全定制的Raspberry Pi Realtime Linux kernel、rootfs；提供Ardupilot控制软件的硬件抽象层支持（上述女儿板所带传感器外加模拟超声波输入）；提供Ardupilot地面站（APM Planner 2）软件支持；提供演示应用程序、传感器操作示例代码、文档手册。
 
   - 下一步加入
 
