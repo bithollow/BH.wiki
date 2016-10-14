@@ -1,5 +1,5 @@
 # 为IoT、Robotics开发准备的通用传感器开发套件
-
+[English version](https://github.com/bithollow/BH/wiki/IISC-story(EN))
 - 背景
 
   IoT和Robotics的生态、动机、壁垒、市场、投资趋势介绍，从著名的BUSINESS INSIDER的[统计说明](http://static-bii.businessinsider.com/image/5697ecbf771aeabc5e549175/infographic-%20the%20iot%202015_20150114.png%3C/p), 可以看到产业链条正在逐渐建立，研发机构、公司、团体都在积极投身于：原材料、制造、基础设备研发、应用开发等。在基础设备研发和应用开发中，为了获取来自环境的反馈，各种类型的传感器扮演了越来越重要的角色。对于一个处在早期开发的产品来讲，如何选择原型开发板和相关的传感器板，决定着成本、开发周期和人力投入的巨大差距。
